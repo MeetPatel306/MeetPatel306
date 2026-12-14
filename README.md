@@ -2,7 +2,7 @@
 
 B.Tech Information Technology student and aspiring full-stack developer. I build web applications with the MERN stack and explore AI and machine learning with Python.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Meet_Patel-0A66C2?style=flat)](https://www.linkedin.com/in/meet-patel-36b687286)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Meet_Patel-0A66C2?style=flat)](https://www.linkedin.com/in/meet-patel-202881372/)
 [![Instagram](https://img.shields.io/badge/Instagram-meetpatel__306-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/meetpatel_306)
 [![GitHub](https://img.shields.io/badge/GitHub-MeetPatel306-3C3C3C?style=flat&logo=github&logoColor=white)](https://github.com/MeetPatel306)
 
@@ -78,4 +78,4 @@ AI-assisted financial risk analysis for companies: fraud-risk scoring, red-flag 
 
 ### Contact
 
-The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/meet-patel-36b687286).
+The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/meet-patel-202881372/).
