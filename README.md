@@ -1,86 +1,45 @@
-![GitHub Banner](https://camo.githubusercontent.com/f9e02e7b78419b8a446932b9ea4e38368e70324cad524a666ed7e9e39f58c8a1/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f39302f37302f33322f39303730333234636466633037633638643630656564306333396537373537332e676966)
+<h1 align="center">Meet Patel</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=B.Tech+IT+Student;MERN+Stack+Developer;AI+%26+ML+Learner;Building+Real+World+Projects" />
+  B.Tech IT Student &nbsp;·&nbsp; Aspiring Full-Stack Developer &nbsp;·&nbsp; AI/ML Enthusiast
 </p>
-
-# Hi 👋 I'm Meet Patel  
-
-🎓 B.Tech IT Student | 💻 Aspiring Full-Stack Developer | 🤖 AI/ML Enthusiast  
-
-I am a motivated IT student focused on building real-world applications and strengthening my problem-solving skills. I enjoy working with modern web technologies and exploring Artificial Intelligence & Machine Learning using Python. I believe in continuous learning, writing clean code, and building practical solutions.
-
----
-
-## 🚀 Currently Working On  
-
-- 🌱 Learning MERN Stack (MongoDB, Express, React, Node.js)  
-- 🤖 Exploring AI & Machine Learning with Python  
-- 🛠 Building portfolio-ready full-stack projects  
-
----
-
-## 🌐 Connect With Me  
-
-<p align="left">
-<a href="https://www.linkedin.com/in/meet-patel-36b687286">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
-</a>
-
-<a href="https://www.instagram.com/meetpatel_306">
-  <img src="https://skillicons.dev/icons?i=instagram" height="40"/>
-</a>
-</p>
-
----
-
-## 🧰 Languages & Tools  
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,python,java,git,github,vscode,tensorflow" />
-</p>
-
----
-<!-- 
-## 📊 GitHub Performance  
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=parthu0030&show_icons=true&theme=tokyonight&cache_seconds=1800"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parthu0030&layout=compact&theme=tokyonight&cache_seconds=1800"/>
+  I build practical web applications and explore machine learning with Python,
+  with a focus on clean code and solid problem-solving.
 </p>
-
----
-
-## 🔥 Contribution Streak  
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=parthu0030&theme=tokyonight&cache_seconds=1800"/>
+  <a href="https://www.linkedin.com/in/meet-patel-36b687286"><img src="https://skillicons.dev/icons?i=linkedin" height="28" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="https://www.instagram.com/meetpatel_306"><img src="https://skillicons.dev/icons?i=instagram" height="28" alt="Instagram"></a>
 </p>
 
---- -->
+<br>
 
-## 📂 Featured Projects  
+### Currently
 
-### 🔹 Movie Ticket Booking System
-**Tech:** MongoDB, Express.js, React.js, Node.js (MERN Stack)  
-- Engineered real-time seat locking using optimistic UI synced with MongoDB session state.
-- User authentication with secure login system   
-- Clean and responsive UI for better user experience  
-🔗 GitHub Repo: https://github.com/MeetPatel306/MovieTicketBooking 
+- Building with the MERN stack — MongoDB, Express, React, Node.js
+- Exploring AI and machine learning with Python
+- Shipping practical, portfolio-ready full-stack projects
 
----
+### Tech stack
 
-### 🔹 Bookify – Hotel \& Restaurant Booking Platform  
-**Tech:** Node.js, MySQL, HTML/CSS
--Created a hotel and restaurant booking system with real-time availability tracking.
--Implemented authentication and email integration, supporting 100+ simulated test users.
--Optimized backend queries, achieving sub-500 ms response times.
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,python,java,tensorflow,git,github,vscode&perline=7" alt="HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, MySQL, Python, Java, TensorFlow, Git, GitHub, VS Code" width="336">
+</p>
 
+### Featured projects
 
-## ⚡ About Me  
+**[Movie Ticket Booking System](https://github.com/MeetPatel306/MovieTicketBooking)** &nbsp;·&nbsp; <sub>MongoDB · Express · React · Node.js</sub>\
+Full-stack booking app with real-time seat locking, secure login and a clean, responsive UI. &nbsp;[Live demo ↗](https://movie-ticket-booking-liart-beta.vercel.app)
 
-I enjoy learning new technologies and adapting quickly to modern development trends while maintaining strong programming fundamentals. My goal is to become a skilled full-stack developer and contribute to impactful software projects.
+**[Bookify](https://github.com/MeetPatel306/Bookify)** &nbsp;·&nbsp; <sub>Node.js · MySQL · HTML/CSS</sub>\
+Hotel and restaurant booking platform with real-time availability, authentication and email integration.
 
----
+**[AuditGPT](https://github.com/MeetPatel306/auditgpt-financial-risk-ai)** &nbsp;·&nbsp; <sub>React · FastAPI · Python · MongoDB</sub>\
+Team project: AI-assisted financial risk analysis with fraud-risk scoring and audit insights. &nbsp;[Live demo ↗](https://auditgpt-financial-risk-ai-yylt.vercel.app)
 
-⭐ Feel free to explore my repositories and connect with me!
+### About
+
+I pick up new technologies quickly while keeping strong fundamentals. My goal is to grow into a skilled full-stack developer and contribute to software that makes a real difference.
